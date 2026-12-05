@@ -7,6 +7,9 @@ baseurl: ""
 
 theme: minima
 
+minima:
+  hide_site_feed_link: true
+
 github_username: nikwilldoit
 
 header_pages:
