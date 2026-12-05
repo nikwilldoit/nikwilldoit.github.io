@@ -1,0 +1,19 @@
+title: My corner of the internet
+description: Thoughts, ideas and experiments.
+author: Nikwilldoit
+
+url: "https://nikwilldoit.github.io"
+baseurl: ""
+
+theme: minima
+
+github_username: nikwilldoit
+
+header_pages:
+  - about.md
+  - projects.md
+
+plugins:
+  - jekyll-feed
+
+permalink: /:year/:month/:day/:title/
