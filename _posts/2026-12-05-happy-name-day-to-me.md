@@ -13,3 +13,5 @@ Well, almost no one. My bank actually sent me an automated email wishing me *"Ha
 There is something oddly funny about realizing that an algorithm in a corporate CRM system remembered your name day before your actual social circle did. To be fair life gets busy, people forget dates, and we all get caught up in our own routines so there’s no hard feelings.
 
 At the end of the day, having family who remember is what actually counts. As for everyone else, I’ll just assume their messages got lost in the mail and thank my bank for keeping the tradition alive.
+
+P.S. Shoutout to the 3 real ones who actually remembered HUGE W .
