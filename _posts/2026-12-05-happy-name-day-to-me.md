@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Happy Name Day to Me"
-date: 2026-12-05
+date: 2026-12-06
 ---
 
 Today is December 6th the feast day of Agios Nikolaos which in Greece means it’s my name day. Usually this is the kind of day where your phone buzzes nonstop with messages and calls. 
