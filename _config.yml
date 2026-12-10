@@ -1,18 +1,31 @@
-title: My corner of the internet
-description: Thoughts, ideas and experiments.
-author: Nikwilldoit
+title: "Nikolaos Poulopoulos"
+description: "Computer Science student and software developer based in Athens, Greece."
+author: "Nikolaos Poulopoulos"
 
 url: "https://nikwilldoit.github.io"
 baseurl: ""
+lang: en
 
 theme: minima
+markdown: kramdown
 
 github_username: nikwilldoit
 
+# Keep the existing URL structure so old blog links continue to work.
+permalink: /:year/:month/:day/:title/
+
 header_pages:
+  - projects.md
+  - blog.md
   - about.md
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
 
 plugins:
   - jekyll-feed
-
-permalink: /:year/:month/:day/:title/
+  - jekyll-seo-tag
