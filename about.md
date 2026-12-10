@@ -14,8 +14,8 @@ permalink: /about/
   </div>
   <div>
     <h2>Education</h2>
-    <div class="timeline-item"><strong>Athens University of Economics and Business</strong><span>BSc in Computer Science · 2023 — Present</span></div>
-    <div class="timeline-item"><strong>Vilnius University</strong><span>Erasmus+ Exchange · 2025 — 2026</span></div>
+    <div class="timeline-item"><strong>Athens University of Economics and Business</strong><span>BSc in Computer Science · 2023 - Present</span></div>
+    <div class="timeline-item"><strong>Vilnius University</strong><span>Erasmus+ Exchange · 2025 - 2026</span></div>
     <div class="timeline-item"><strong>1st Technical Lyceum of Lavrio</strong><span>High School Diploma · GPA 19.4/20</span></div>
   </div>
 </div>
