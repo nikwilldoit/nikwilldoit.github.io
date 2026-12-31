@@ -232,8 +232,10 @@ h3 {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  object-fit: contain;
-  background: white;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+  background: #000;
 }
 
 .hero {
