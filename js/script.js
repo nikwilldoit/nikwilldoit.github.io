@@ -45,3 +45,41 @@ const observer = new IntersectionObserver(
 );
 
 document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+document.querySelectorAll("[data-copy-email]").forEach((btn) => {
+  btn.addEventListener("click", async () => {
+    const email = btn.getAttribute("data-copy-email");
+    const original = btn.textContent;
+    try {
+      await navigator.clipboard.writeText(email);
+      btn.textContent = "Email copied";
+      btn.classList.add("is-copied");
+      setTimeout(() => {
+        btn.textContent = original;
+        btn.classList.remove("is-copied");
+      }, 1800);
+    } catch {
+      window.location.href = `mailto:${email}`;
+    }
+  });
+});
+
+const sections = document.querySelectorAll("main section[id]");
+const navLinks = document.querySelectorAll('.nav a[href^="#"]');
+
+if (sections.length && navLinks.length) {
+  const spy = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute("id");
+          navLinks.forEach((link) => {
+            link.classList.toggle("is-active", link.getAttribute("href") === `#${id}`);
+          });
+        }
+      });
+    },
+    { rootMargin: "-35% 0px -55% 0px" }
+  );
+  sections.forEach((s) => spy.observe(s));
+}
