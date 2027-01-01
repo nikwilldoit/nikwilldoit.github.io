@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nikolaos Poulopoulos</title>
-  <meta name="description" content="Personal portfolio of Nikolaos Poulopoulos, Computer Science student at AUEB building backend systems, full-stack web apps, cloud infrastructure, and AI-powered mobile software." />
+  <meta name="description" content="Personal portfolio of Nikolaos Poulopoulos, Computer Science student at AUEB." />
   <link rel="canonical" href="https://nikolaospoulopoulos.com/" />
   <meta property="og:title" content="Nikolaos Poulopoulos" />
-  <meta property="og:description" content="Computer Science student at AUEB. Backend systems, full-stack web apps, cloud infrastructure, and edge AI." />
+  <meta property="og:description" content="Computer Science student at AUEB." />
   <meta property="og:url" content="https://nikolaospoulopoulos.com/" />
   <meta property="og:type" content="website" />
   <link rel="icon" href="assets/photo.png" type="image/png" />
@@ -26,8 +26,6 @@
       </a>
       <nav class="nav" aria-label="Primary navigation">
         <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
         <a href="https://drive.google.com/file/d/1P3N7DlUlVqYxLLr35xwwDufTK3mb9HbL/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV</a>
         <a href="contact.html">Contact</a>
         <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme"></button>
@@ -43,17 +41,16 @@
         </div>
 
         <div class="hero-copy reveal">
-          <p class="hero-meta">Athens, Greece · BSc Computer Science, AUEB</p>
           <h1>Hi, I'm Nikolas</h1>
           <p class="hero-lead">
             Computer Science student at <a class="inline-link" href="https://www.aueb.gr/en" target="_blank" rel="noopener noreferrer">AUEB</a>
-            with Erasmus+ exchange experience at <a class="inline-link" href="https://www.vu.lt/en" target="_blank" rel="noopener noreferrer">Vilnius University</a>.
-            I build backend systems, full-stack web apps, cloud infrastructure, and Android software with a focus on clean architecture and reliability.
+            and Erasmus+ alumnus of <a class="inline-link" href="https://www.vu.lt/en" target="_blank" rel="noopener noreferrer">Vilnius University</a>.
+            I build backend systems, full-stack web apps, and Android software.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">View Projects</a>
-            <a class="btn btn-secondary" href="contact.html">Contact me</a>
-            <a class="btn btn-secondary" href="https://drive.google.com/file/d/1P3N7DlUlVqYxLLr35xwwDufTK3mb9HbL/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download CV</a>
+            <a class="btn btn-primary" href="#projects">Projects</a>
+            <a class="btn btn-secondary" href="contact.html">Contact</a>
+            <a class="btn btn-secondary" href="https://drive.google.com/file/d/1P3N7DlUlVqYxLLr35xwwDufTK3mb9HbL/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV</a>
           </div>
           <div class="hero-social" aria-label="Social links">
             <a href="https://github.com/nikwilldoit" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -68,167 +65,70 @@
       <div class="container">
         <div class="section-heading-row reveal">
           <div class="section-heading">
-            <span class="eyebrow">Selected Work</span>
             <h2>Projects</h2>
           </div>
-          <a class="text-link" href="https://github.com/nikwilldoit" target="_blank" rel="noopener noreferrer">More on GitHub →</a>
+          <a class="text-link" href="https://github.com/nikwilldoit" target="_blank" rel="noopener noreferrer">GitHub →</a>
         </div>
 
         <div class="project-list">
           <article class="project-card reveal">
             <div class="project-header">
               <div>
-                <span class="project-tag">Android · Edge AI · Feb 2026 - June 2026</span>
-                <h3>Decyra: Edge AI Assistant &amp; Facial Authentication</h3>
-                <p class="project-subtitle">AI-Powered Student Mentorship Android App</p>
+                <h3>Decyra</h3>
+                <p class="project-subtitle">AI-powered student mentorship Android app with RAG, on-device FaceNet, and WebRTC.</p>
               </div>
-              <a class="text-link" href="https://github.com/nikwilldoit/Decyra" target="_blank" rel="noopener noreferrer">GitHub →</a>
+              <a class="text-link" href="https://github.com/nikwilldoit/Decyra" target="_blank" rel="noopener noreferrer">Code →</a>
             </div>
-            <ul class="detail-list">
-              <li>Engineered an optimized RAG pipeline with semantic intent routing, vector database retrieval, and two-stage reranking to minimize token overhead and query latency.</li>
-              <li>Implemented on-device facial verification with AR alignment guidance and quantized FaceNet for real-time embedding matching.</li>
-              <li>Integrated real-time messaging, community forums, and WebRTC video conferencing backed by AWS, Firebase, and Supabase.</li>
-            </ul>
-            <p class="tech-line">Kotlin · Jetpack Compose · RAG · FaceNet · WebRTC · AWS · Firebase · Supabase</p>
+            <p class="tech-line">Kotlin · Jetpack Compose · RAG · AWS</p>
           </article>
 
           <article class="project-card reveal">
             <div class="project-header">
               <div>
-                <span class="project-tag">Backend · Full-Stack · Feb 2026 - June 2026</span>
-                <h3>PitosPies Platform (Web App &amp; REST API)</h3>
-                <p class="project-subtitle">E-Commerce Web Application &amp; RESTful Web Service</p>
+                <h3>PitosPies Platform</h3>
+                <p class="project-subtitle">E-commerce ordering web app and standalone REST API with Spring Security and MySQL.</p>
               </div>
             </div>
-            <ul class="detail-list">
-              <li>Built a server-side ordering web application (Spring MVC, Thymeleaf) and a standalone RESTful API supporting JSON/XML payloads, pagination, sorting, and full CRUD.</li>
-              <li>Implemented role-based authorization (<code>ROLE_USER</code> / <code>ROLE_ADMIN</code>), BCrypt password hashing, email verification, and custom Jakarta Bean Validation constraints using Spring Security.</li>
-              <li>Architected relational persistence with Spring Data JDBC and MySQL, integrating Spring Cache alongside automated email (JavaMailSender) and SMS (Twilio) notifications.</li>
-            </ul>
-            <p class="tech-line">Java · Spring Boot · Spring MVC · Spring Security · MySQL · Thymeleaf · Twilio</p>
+            <p class="tech-line">Java · Spring Boot · Spring Security · MySQL</p>
           </article>
 
           <article class="project-card reveal">
             <div class="project-header">
               <div>
-                <span class="project-tag">SaaS · Full-Stack · Sept 2025 - Jan 2026</span>
-                <h3>Raki SaaS System</h3>
-                <p class="project-subtitle">Full-Stack POS Web Application</p>
+                <h3>Raki SaaS</h3>
+                <p class="project-subtitle">Full-stack POS web application with JWT auth and role-based access control.</p>
               </div>
             </div>
-            <ul class="detail-list">
-              <li>Engineered a full-stack SaaS POS platform to streamline menu, order, reservation, staff, and taxation workflows across 5 core business modules for small businesses.</li>
-              <li>Designed modular backend business logic and secure REST APIs using Spring Boot, JWT authentication, and role-based access control.</li>
-              <li>Built a responsive React frontend and performed end-to-end functional and API testing for reliable daily operations.</li>
-            </ul>
-            <p class="tech-line">Spring Boot · React · JWT · REST API · RBAC · Functional Testing</p>
+            <p class="tech-line">Spring Boot · React · JWT · REST API</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="education" class="section">
+    <section class="section">
       <div class="container">
         <div class="intro-grid">
           <div class="section-heading reveal">
-            <span class="eyebrow">Background</span>
-            <h2>Education &amp; Certifications</h2>
+            <h2>Education</h2>
           </div>
 
-          <div class="stack-lg">
-            <div class="timeline reveal">
-              <div class="timeline-item">
-                <div class="timeline-meta">
-                  <strong>Athens University of Economics and Business (AUEB)</strong>
-                  <span>Oct 2023 – Present · Athens, Greece</span>
-                </div>
-                <p class="timeline-role">BSc in Computer Science</p>
-                <p>Minor / Specialization: Software Systems (5+ specialized courses completed).</p>
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <div class="timeline-meta">
+                <strong>Athens University of Economics and Business (AUEB)</strong>
+                <span>2023 - Present</span>
               </div>
-
-              <div class="timeline-item">
-                <div class="timeline-meta">
-                  <strong>Vilnius University</strong>
-                  <span>Sept 2025 – Jan 2026 · Vilnius, Lithuania</span>
-                </div>
-                <p class="timeline-role">Exchange Studies in Mathematics &amp; Informatics (Erasmus+)</p>
-              </div>
-
-              <div class="timeline-item">
-                <div class="timeline-meta">
-                  <strong>1st Technical Lyceum of Lavrio</strong>
-                  <span>Sept 2020 – June 2023 · Lavrio, Greece</span>
-                </div>
-                <p class="timeline-role">High School Diploma &amp; Technical Degree in IT Applications</p>
-                <p>Graduated top of class (Diploma GPA: 19.4/20 · Technical Degree GPA: 19.6/20).</p>
-              </div>
+              <p>BSc in Computer Science · Software Systems</p>
             </div>
 
-            <div class="cert-block reveal">
-              <h3 class="sub-heading">Certifications &amp; Awards</h3>
-              <ul class="clean-list">
-                <li>
-                  <div class="cert-row">
-                    <strong>Oracle Cloud Infrastructure (OCI) Agentic AI Foundations Associate</strong>
-                    <span>Dec 2026</span>
-                  </div>
-                  <p>Oracle</p>
-                </li>
-                <li>
-                  <div class="cert-row">
-                    <strong>Oracle Cloud Infrastructure (OCI) Foundations Associate</strong>
-                    <span>Nov 2026</span>
-                  </div>
-                  <p>Oracle</p>
-                </li>
-                <li>
-                  <div class="cert-row">
-                    <strong>Galactic Problem Solver - NASA International Space Apps Challenge 2026</strong>
-                    <span>Nov 2026</span>
-                  </div>
-                  <p>Project: OlympusHealth</p>
-                </li>
-              </ul>
+            <div class="timeline-item">
+              <div class="timeline-meta">
+                <strong>Vilnius University</strong>
+                <span>2025 - 2026</span>
+              </div>
+              <p>Exchange Studies in Mathematics &amp; Informatics (Erasmus+)</p>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="section section-muted">
-      <div class="container">
-        <div class="intro-grid">
-          <div class="section-heading reveal">
-            <span class="eyebrow">Toolbox</span>
-            <h2>Technical Skills</h2>
-          </div>
-
-          <dl class="skills-list reveal">
-            <div class="skill-row">
-              <dt>Languages</dt>
-              <dd>Java, JavaScript, Python, C/C++, SQL, Kotlin, HTML/CSS</dd>
-            </div>
-            <div class="skill-row">
-              <dt>Backend &amp; Databases</dt>
-              <dd>Spring Boot, Spring MVC, Spring Security, Spring Data JDBC, Node.js (Express), REST APIs, JWT Authentication, MySQL, MongoDB (Mongoose), Relational Database Design, Business Logic Modeling</dd>
-            </div>
-            <div class="skill-row">
-              <dt>Frontend &amp; Mobile</dt>
-              <dd>React, Thymeleaf, Jetpack Compose, Responsive UI Design, Fetch API</dd>
-            </div>
-            <div class="skill-row">
-              <dt>Cloud, DevOps &amp; AI</dt>
-              <dd>AWS, Oracle Cloud Infrastructure (OCI), Docker, Firebase, Supabase, Agentic AI (LangChain, MCP), RAG Pipelines, WebRTC</dd>
-            </div>
-            <div class="skill-row">
-              <dt>Engineering Practices</dt>
-              <dd>Git/GitHub, Jira, Postman, Agile/Scrum, Maven, Gradle, API &amp; Functional Testing (UAT), System Design, Parallel Programming (CUDA, OpenMP, POSIX Threads), Distributed Systems (MapReduce, Fault Tolerance)</dd>
-            </div>
-            <div class="skill-row">
-              <dt>Spoken Languages</dt>
-              <dd>Greek (Native), English (Proficient C2)</dd>
-            </div>
-          </dl>
         </div>
       </div>
     </section>
@@ -236,7 +136,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span data-year></span> Nikolaos Poulopoulos · nikolaospoulopoulos.com</p>
+      <p>© <span data-year></span> Nikolaos Poulopoulos</p>
       <div class="footer-links">
         <a href="mailto:nikolaspoulopoulos2005@gmail.com">Email</a>
         <a href="https://github.com/nikwilldoit" target="_blank" rel="noopener noreferrer">GitHub</a>
