@@ -501,6 +501,63 @@ h3 {
   border-radius: var(--radius-lg);
 }
 
+.compact-card {
+  background: color-mix(in srgb, var(--color-surface) 94%, transparent);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-2) var(--space-6);
+}
+
+.compact-row {
+  padding-block: var(--space-4);
+  border-bottom: 1px solid var(--color-divider);
+}
+
+.compact-row:last-child {
+  border-bottom: 0;
+}
+
+.compact-row-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-4);
+  margin-bottom: 0.15rem;
+}
+
+.compact-row-head strong {
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  min-width: 0;
+}
+
+.compact-row-head span {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.compact-row p {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+  max-width: none;
+  margin: 0;
+}
+
+@media (max-width: 560px) {
+  .compact-card {
+    padding: var(--space-2) var(--space-4);
+  }
+
+  .compact-row-head {
+    flex-wrap: wrap;
+    gap: 0.1rem;
+  }
+}
+
 .project-list {
   display: grid;
   gap: var(--space-4);
